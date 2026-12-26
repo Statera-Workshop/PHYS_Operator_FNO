@@ -1,0 +1,17 @@
+{
+ "name": "phys_fno",
+ "group": "PHYS",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the reference",
+ "metric": "relative L2 error (lower is better)",
+ "value": 0.0111,
+ "chance": 0.5548,
+ "first10_loss": 0.11486,
+ "last10_loss": 0.00537,
+ "gpu_h": 0.009,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 15:17",
+ "notes": "Fourier Neural Operator (Li et al. 2021) from the neuraloperator package, 4 layers, 16 x 16 modes, 32 channels; 1000 / 200 problems; seed 777"
+}
